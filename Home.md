@@ -1,4 +1,4 @@
 # Rocksteady Dev
 
-[Timeline]
-[Outline]
+[[Timeline]]
+[[Outline]]
