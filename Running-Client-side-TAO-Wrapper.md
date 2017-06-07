@@ -21,3 +21,7 @@ $ ./scripts/cluster.py  --client=obj.master/apps/tao
 # Hacking
 
 In `apps/tao.cc`, look for `runAll` to add more tests. Some of the API is still `ifdef`ed out, but the range operations should be pretty easy to implement given the current structure of the assoc objects.
+
+# Possible Benchmarks/Tests
+
+[Linkbench](https://github.com/facebookarchive/linkbench)
