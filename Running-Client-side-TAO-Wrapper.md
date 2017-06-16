@@ -10,7 +10,7 @@ $ make -j 12 all obj.tao/apps/tao
 On Stanford cluster, reserve a few machines, then run the client with cluster.py.
 
 ```
-$ rcres lease 2h rc40-43
+$ rcres lease 2h rc40-44
 $ ./scripts/cluster.py  --client=obj.master/apps/tao 
 --- Tests complete ---
 **** coordinator.rc49.log:
