@@ -11,7 +11,7 @@ On Stanford cluster, reserve a few machines, then run the client with cluster.py
 
 ```
 $ rcres lease 2h rc40-44
-$ ./scripts/cluster.py  --client=obj.master/apps/tao 
+$ ./scripts/cluster.py  --client=obj.tao/apps/tao 
 --- Tests complete ---
 **** coordinator.rc49.log:
 1496855796.045263342 CoordinatorClusterClock.cc:159 in recoverClusterTime WARNING[1]: couldn't find "coordinatorClusterClock" object in external storage; starting new clock from zero; benign if starting new cluster from scratch, may cause linearizability failures otherwise
